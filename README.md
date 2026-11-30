@@ -28,16 +28,26 @@ Practice solutions go into [DSA-practice](https://github.com/vishudh17/DSA-pract
 
 ### 🧩 Projects
 
-| Project | My role |
-| --- | --- |
-| **[CoreMind](https://www.coremind-research.com)** | Revamped the project |
-| **CFICS** | Team member · 🚧 planning my own additions |
+| Project | What it is | Tech | My role |
+| --- | --- | --- | --- |
+| **[CoreMind](https://www.coremind-research.com)** | An AI assistant that reads CoreMind's website and documents and answers questions about them using retrieval-augmented generation (RAG) | Python, LangChain, ChromaDB, Google Gemini | Revamped the project |
+| **CFICS** | College group project | | Team member · 🚧 planning my own additions |
 
 *More coming as I build my own projects.*
 
-### 🛠️ Tools I use
+### 🛠️ Tech I've worked with
 
-<p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="36" height="36"/> </p>
+**Languages**
+
+<p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="36" height="36"/> </p>
+
+**Libraries**
+
+<p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="opencv" width="36" height="36"/> </p>
+
+**Tools**
+
+<p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xcode/xcode-original.svg" alt="xcode" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kaggle/kaggle-original.svg" alt="kaggle" width="36" height="36"/> </p>
 
 ### 💭 Quote of the moment
 
