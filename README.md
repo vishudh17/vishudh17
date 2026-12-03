@@ -30,8 +30,9 @@ Practice solutions go into [DSA-practice](https://github.com/vishudh17/DSA-pract
 
 | Project | What it is | Tech | My role |
 | --- | --- | --- | --- |
-| **[CoreMind](https://www.coremind-research.com)** | An AI assistant that reads CoreMind's website and documents and answers questions about them using retrieval-augmented generation (RAG) | Python, LangChain, ChromaDB, Google Gemini | Revamped the project |
-| **CFICS** | College group project | | Team member  |
+| **[CoreMind](https://www.coremind-research.com)** | Coremind's website — a revamp — plus an internal RAG bot I built (not yet live) | Python, LangChain, ChromaDB, Google Gemini | Built and revamped the project |
+| **CFICS** | Internal HR & leave management system used by Coremind | .NET, MySQL | Team member |
+| **CPICS** | Internal Coremind database for survey data analysis | — | Team member |
 
 *More coming as I build my own projects.*
 
