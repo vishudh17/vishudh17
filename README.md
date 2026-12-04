@@ -32,7 +32,7 @@ Practice solutions go into [DSA-practice](https://github.com/vishudh17/DSA-pract
 | --- | --- | --- | --- |
 | **[CoreMind](https://www.coremind-research.com)** | Coremind's website — a revamp — plus an internal RAG bot I built (not yet live) | Python, LangChain, ChromaDB, Google Gemini | Built and revamped the project |
 | **CFICS** | Internal HR & leave management system used by Coremind | .NET, MySQL | Team member |
-| **CPICS** | Internal Coremind database for survey data analysis | — | Team member |
+| **CPICS** | CoreMind Panel Information Capture System — internal database of survey panel respondents, filterable by geography, education, profession, age, gender, company size and income | SQL, C | Team member |
 
 *More coming as I build my own projects.*
 
